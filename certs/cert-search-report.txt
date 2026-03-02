@@ -1,0 +1,68 @@
+# Relatório de busca de certificado corporativo
+
+Palavras-chave: comerc,certificado-local,proxy,inspection
+
+## Top candidatos
+- score=0 | file=/etc/ssl/certs/ca-certificates.crt
+  subject=CN = ACCVRAIZ1, OU = PKIACCV, O = ACCV, C = ES
+  issuer=CN = ACCVRAIZ1, OU = PKIACCV, O = ACCV, C = ES
+- score=0 | file=/usr/share/ca-certificates/mozilla/ACCVRAIZ1.crt
+  subject=CN = ACCVRAIZ1, OU = PKIACCV, O = ACCV, C = ES
+  issuer=CN = ACCVRAIZ1, OU = PKIACCV, O = ACCV, C = ES
+- score=0 | file=/usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM.crt
+  subject=C = ES, O = FNMT-RCM, OU = AC RAIZ FNMT-RCM
+  issuer=C = ES, O = FNMT-RCM, OU = AC RAIZ FNMT-RCM
+- score=0 | file=/usr/share/ca-certificates/mozilla/AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.crt
+  subject=C = ES, O = FNMT-RCM, OU = Ceres, organizationIdentifier = VATES-Q2826004J, CN = AC RAIZ FNMT-RCM SERVIDORES SEGUROS
+  issuer=C = ES, O = FNMT-RCM, OU = Ceres, organizationIdentifier = VATES-Q2826004J, CN = AC RAIZ FNMT-RCM SERVIDORES SEGUROS
+- score=0 | file=/usr/share/ca-certificates/mozilla/ANF_Secure_Server_Root_CA.crt
+  subject=serialNumber = G63287510, C = ES, O = ANF Autoridad de Certificacion, OU = ANF CA Raiz, CN = ANF Secure Server Root CA
+  issuer=serialNumber = G63287510, C = ES, O = ANF Autoridad de Certificacion, OU = ANF CA Raiz, CN = ANF Secure Server Root CA
+- score=0 | file=/usr/share/ca-certificates/mozilla/Actalis_Authentication_Root_CA.crt
+  subject=C = IT, L = Milan, O = Actalis S.p.A./03358520967, CN = Actalis Authentication Root CA
+  issuer=C = IT, L = Milan, O = Actalis S.p.A./03358520967, CN = Actalis Authentication Root CA
+- score=0 | file=/usr/share/ca-certificates/mozilla/AffirmTrust_Commercial.crt
+  subject=C = US, O = AffirmTrust, CN = AffirmTrust Commercial
+  issuer=C = US, O = AffirmTrust, CN = AffirmTrust Commercial
+- score=0 | file=/usr/share/ca-certificates/mozilla/AffirmTrust_Networking.crt
+  subject=C = US, O = AffirmTrust, CN = AffirmTrust Networking
+  issuer=C = US, O = AffirmTrust, CN = AffirmTrust Networking
+- score=0 | file=/usr/share/ca-certificates/mozilla/AffirmTrust_Premium.crt
+  subject=C = US, O = AffirmTrust, CN = AffirmTrust Premium
+  issuer=C = US, O = AffirmTrust, CN = AffirmTrust Premium
+- score=0 | file=/usr/share/ca-certificates/mozilla/AffirmTrust_Premium_ECC.crt
+  subject=C = US, O = AffirmTrust, CN = AffirmTrust Premium ECC
+  issuer=C = US, O = AffirmTrust, CN = AffirmTrust Premium ECC
+- score=0 | file=/usr/share/ca-certificates/mozilla/Amazon_Root_CA_1.crt
+  subject=C = US, O = Amazon, CN = Amazon Root CA 1
+  issuer=C = US, O = Amazon, CN = Amazon Root CA 1
+- score=0 | file=/usr/share/ca-certificates/mozilla/Amazon_Root_CA_2.crt
+  subject=C = US, O = Amazon, CN = Amazon Root CA 2
+  issuer=C = US, O = Amazon, CN = Amazon Root CA 2
+- score=0 | file=/usr/share/ca-certificates/mozilla/Amazon_Root_CA_3.crt
+  subject=C = US, O = Amazon, CN = Amazon Root CA 3
+  issuer=C = US, O = Amazon, CN = Amazon Root CA 3
+- score=0 | file=/usr/share/ca-certificates/mozilla/Amazon_Root_CA_4.crt
+  subject=C = US, O = Amazon, CN = Amazon Root CA 4
+  issuer=C = US, O = Amazon, CN = Amazon Root CA 4
+- score=0 | file=/usr/share/ca-certificates/mozilla/Atos_TrustedRoot_2011.crt
+  subject=CN = Atos TrustedRoot 2011, O = Atos, C = DE
+  issuer=CN = Atos TrustedRoot 2011, O = Atos, C = DE
+- score=0 | file=/usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_ECC_TLS_2021.crt
+  subject=CN = Atos TrustedRoot Root CA ECC TLS 2021, O = Atos, C = DE
+  issuer=CN = Atos TrustedRoot Root CA ECC TLS 2021, O = Atos, C = DE
+- score=0 | file=/usr/share/ca-certificates/mozilla/Atos_TrustedRoot_Root_CA_RSA_TLS_2021.crt
+  subject=CN = Atos TrustedRoot Root CA RSA TLS 2021, O = Atos, C = DE
+  issuer=CN = Atos TrustedRoot Root CA RSA TLS 2021, O = Atos, C = DE
+- score=0 | file=/usr/share/ca-certificates/mozilla/Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.crt
+  subject=C = ES, CN = Autoridad de Certificacion Firmaprofesional CIF A62634068
+  issuer=C = ES, CN = Autoridad de Certificacion Firmaprofesional CIF A62634068
+- score=0 | file=/usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA1.crt
+  subject=C = CN, O = BEIJING CERTIFICATE AUTHORITY, CN = BJCA Global Root CA1
+  issuer=C = CN, O = BEIJING CERTIFICATE AUTHORITY, CN = BJCA Global Root CA1
+- score=0 | file=/usr/share/ca-certificates/mozilla/BJCA_Global_Root_CA2.crt
+  subject=C = CN, O = BEIJING CERTIFICATE AUTHORITY, CN = BJCA Global Root CA2
+  issuer=C = CN, O = BEIJING CERTIFICATE AUTHORITY, CN = BJCA Global Root CA2
+
+## Resultado
+Nenhum candidato com score > 0 foi copiado automaticamente.
