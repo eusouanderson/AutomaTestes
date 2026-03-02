@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutomaTestes</title>
+    <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AutomaTestes</h1>
+      <p>Gere e execute testes Robot Framework a partir de prompts.</p>
+      <div id="status-area" class="status {% if status_message %}ok{% endif %}">
+        {{ status_message or "" }}
+      </div>
+
+      <section class="card">
+        <h2>Gerar Teste</h2>
+        <form
+          method="post"
+          action="/ui/generate"
+          hx-post="/ui/generate"
+          hx-target="#output"
+          hx-swap="innerHTML"
+        >
+          <label for="file_name">Nome base do arquivo (opcional)</label>
+          <input id="file_name" name="file_name" type="text" placeholder="login-api" />
+
+          <label for="prompt">Prompt</label>
+          <textarea
+            id="prompt"
+            name="prompt"
+            rows="10"
+            placeholder="Descreva o cenário de teste..."
+            required
+          ></textarea>
+
+          <button type="submit">Gerar Teste</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Executar Teste</h2>
+        <form
+          method="post"
+          action="/ui/execute"
+          hx-post="/ui/execute"
+          hx-target="#execution"
+          hx-swap="innerHTML"
+        >
+          <label for="exec_file">Nome do arquivo .robot</label>
+          <input
+            id="exec_file"
+            name="file_name"
+            type="text"
+            placeholder="20260302-120000-login-api.robot"
+            required
+          />
+          <button type="submit">Executar</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Saída da Geração</h2>
+        <div id="output">
+          <pre>{{ generated_content }}</pre>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Logs de Execução</h2>
+        <div id="execution">{{ logs }}</div>
+      </section>
+
+      <section class="card">
+        <h2>Testes Disponíveis</h2>
+        <ul id="tests-list">
+          {% for test_file in tests %}
+          <li>{{ test_file }}</li>
+          {% else %}
+          <li>Nenhum teste gerado.</li>
+          {% endfor %}
+        </ul>
+      </section>
+    </main>
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>

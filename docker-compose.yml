@@ -1,0 +1,50 @@
+services:
+  automa-testes:
+    build:
+      context: .
+    container_name: automa-testes
+    env_file:
+      - .env
+    ports:
+      - '${HOST_PORT:-8000}:8000'
+    depends_on:
+      ollama:
+        condition: service_healthy
+    volumes:
+      - generated_tests:/app/generated_tests
+    networks:
+      - automa_net
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    env_file:
+      - .env
+    environment:
+      HTTP_PROXY: ${HTTP_PROXY:-}
+      HTTPS_PROXY: ${HTTPS_PROXY:-}
+      NO_PROXY: ${NO_PROXY:-localhost,127.0.0.1,ollama,automa-testes}
+      SSL_CERT_FILE: ${SSL_CERT_FILE:-/etc/ssl/certs/ca-certificates.crt}
+    ports:
+      - '11434:11434'
+    volumes:
+      - ollama_models:/root/.ollama
+      - ./certs:/host-ca:ro
+    entrypoint: ['/bin/sh', '-c']
+    command:
+      - 'cp -f /host-ca/*.crt /usr/local/share/ca-certificates/ 2>/dev/null || true; update-ca-certificates || true; exec /bin/ollama serve'
+    healthcheck:
+      test: ['CMD', 'ollama', 'list']
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    networks:
+      - automa_net
+
+networks:
+  automa_net:
+    driver: bridge
+
+volumes:
+  ollama_models:
+  generated_tests:

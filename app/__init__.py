@@ -1,0 +1,1 @@
+"""AutomaTestes application package."""
